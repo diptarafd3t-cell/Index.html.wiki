@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dip Tarafder | Official Dashboard</title>
-    
     <link rel="canonical" href="https://diptarafder.com/">
     <link href="https://fonts.googleapis.com/css?family=Pacifico:400|Poppins:300,400,600,700" rel="stylesheet">
 
@@ -16,12 +15,20 @@
             --text-light: #ffffff;
         }
 
+        /* --- FADE IN ANIMATION --- */
+        @keyframes fadeInPage {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
         body {
             margin: 0;
             font-family: 'Poppins', sans-serif;
             background-color: var(--bg-dark);
             color: var(--text-light);
             line-height: 1.6;
+            /* Apply animation to the whole body */
+            animation: fadeInPage 1.2s ease-out;
         }
 
         /* Navigation */
@@ -96,6 +103,12 @@
             width: 100%;
             border-radius: 15px;
             border: 2px solid #333;
+            transition: transform 0.5s;
+        }
+
+        /* Hover effect for the profile image */
+        .profile-img img:hover {
+            transform: scale(1.03);
         }
 
         /* Stats Grid */
@@ -139,15 +152,33 @@
             font-weight: bold;
         }
 
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 60px 20px;
+        /* Footer Styling */
+        .site-footer {
             margin-top: 60px;
-            color: #666;
-            font-size: 0.8rem;
+            padding: 60px 20px;
+            text-align: center;
+            background: #111;
             border-top: 1px solid #333;
-            background-color: #111;
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .footer-socials {
+            margin-bottom: 20px;
+        }
+
+        .footer-socials a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .footer-tagline {
+            font-style: italic;
+            margin-bottom: 10px;
+            color: #888;
         }
 
         /* Mobile Responsive */
@@ -161,65 +192,68 @@
 </head>
 <body>
 
-    <nav>
-        <div class="nav-container">
-            <a href="/" class="logo">Dip Tarafder</a>
-            <div class="nav-links">
-                <a href="https://diptarafder.com">HOME</a>
-                <a href="https://www.facebook.com/share/14XQtgeVUnb/" target="_blank">FACEBOOK</a>
-            </div>
+<nav>
+    <div class="nav-container">
+        <a href="/" class="logo">Dip Tarafder</a>
+        <div class="nav-links">
+            <a href="https://diptarafder.com">HOME</a>
+            <a href="https://www.facebook.com/share/14XQtgeVUnb/" target="_blank">FACEBOOK</a>
         </div>
-    </nav>
+    </div>
+</nav>
 
-    <header class="hero">
-        <h1>Need-me</h1>
-        <p><strong>thn_connect</strong></p>
-    </header>
+<header class="hero">
+    <h1>Need-me</h1>
+    <p><strong>thn_connect</strong></p>
+</header>
 
-    <div class="container">
-        <div class="profile-flex">
-            <div class="profile-img">
-                <img src="https://r.8b.io/759243/images/ca05-1-h_mkx8cb9c.jpg" alt="Profile Image">
-            </div>
-            <div class="profile-text">
-                <h2 style="font-size: 3rem; margin: 0;">Hey&lt;it'z-&gt;</h2>
-                <h3 style="color: var(--primary); font-size: 2rem;">Dip tarafder</h3>
-                <p>Hey, MY CHILD_IF YOU NEED ME(dip.R)_THEN CONNECT WITH ME..CAUSE: &lt;i_can_create/&amp;/i_can_erase.. So, don't felt shy. cz u'r bro always-sty-HIGH.</p>
-                
-                <div class="stats">
-                    <div class="stat-item"><h4>19+</h4><p>Age</p></div>
-                    <div class="stat-item"><h4>Single</h4><p>Status</p></div>
-                    <div class="stat-item"><h4>18 Oct</h4><p>Birthday</p></div>
-                </div>
-            </div>
+<div class="container">
+    <div class="profile-flex">
+        <div class="profile-img">
+            <img src="https://r.8b.io/759243/images/ca05-1-h_mkx8cb9c.jpg" alt="Profile Image">
         </div>
-
-        <h2 style="text-align: center; margin: 60px 0 30px;">Information</h2>
-        
-        <div class="grid">
-            <div class="card">
-                <h3>#SINGLE-PRO</h3>
-                <p>STAY SINGLE Be HAPPY 😇🤘<br><em>&lt;advise + warning&gt;</em></p>
-            </div>
-            <div class="card">
-                <h3><a href="https://www.facebook.com/share/14XQtgeVUnb/" target="_blank">On Facebook</a></h3>
-                <p>Get me there officially at @DIP.T</p>
-            </div>
-            <div class="card">
-                <h3>Anti-Programmer</h3>
-                <p>Made with pains & passions.</p>
+        <div class="profile-text">
+            <h2 style="font-size: 3rem; margin: 0;">Hey&lt;it'z-&gt;</h2>
+            <h3 style="color: var(--primary); font-size: 2rem;">Dip tarafder</h3>
+            <p>Hey, MY CHILD_IF YOU NEED ME(dip.R)_THEN CONNECT WITH ME..CAUSE: &lt;i_can_create/&amp;/i_can_erase.. So, don't felt shy. cz u'r bro always-sty-HIGH.</p>
+            <div class="stats">
+                <div class="stat-item"><h4>19+</h4><p>Age</p></div>
+                <div class="stat-item"><h4>Single</h4><p>Status</p></div>
+                <div class="stat-item"><h4>18 Oct</h4><p>Birthday</p></div>
             </div>
         </div>
     </div>
 
-    <footer>
-        <div class="footer-content">
-            <p>© 2026 DIPTARAFDER.COM | Built with Passion</p>
-            <div class="copyright">
-                &copy; 2026 <span style="color: var(--primary);">Dip Tarafder</span> | Official Dashboard
-            </div>
+    <h2 style="text-align: center; margin: 60px 0 30px;">Information</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>#SINGLE-PRO</h3>
+            <p>STAY SINGLE Be HAPPY 😇🤘<br><em>&lt;advise + warning&gt;</em></p>
         </div>
-    </footer>
+        <div class="card">
+            <h3><a href="https://www.facebook.com/share/14XQtgeVUnb/" target="_blank">On Facebook</a></h3>
+            <p>Get me there officially at @DIP.T</p>
+        </div>
+        <div class="card">
+            <h3>Anti-Programmer</h3>
+            <p>Made with pains & passions.</p>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/share/14XQtgeVUnb/" target="_blank">FACEBOOK</a>
+            <a href="https://wa.me/qr/KMJH36GYYS26B1" target="_blank">WHATSAPP</a>
+        </div>
+        <div class="footer-tagline">"I can create & I can erase..."</div>
+        <div class="copyright">
+            &copy; 2026 <strong>Dip Tarafder</strong> | Official Dashboard
+        </div>
+        <p style="margin-top: 10px;">© 2026 DIPTARAFDER.COM | Built with Passion</p>
+    </div>
+</footer>
 
 </body>
 </html>
