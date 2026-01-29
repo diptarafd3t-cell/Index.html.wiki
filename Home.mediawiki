@@ -139,4 +139,10 @@ Welcome to the Index.html wiki!
     <footer>
         <p> © 2026 DIPTARAFDER.COM | Built with Passion</p>l
 }
-    
+    <footer>        <div class="footer-tagline">"I can create & I can erase..."</div>
+        
+        <div class="copyright">
+            &copy; 2026 <span style="color: var(--primary);">Dip Tarafder</span> | Official Dashboard
+        </div>
+    </div>
+</footer>
