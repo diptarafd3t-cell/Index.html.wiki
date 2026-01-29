@@ -1,18 +1,14 @@
-Welcome to the Index.html wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dip Tarafder | Official Site</title>
+    <title>Dip Tarafder | Official Dashboard</title>
     
-    <meta name="description" content="Official profile of Dip Tarafder. Connect via Facebook or WhatsApp.">
     <link rel="canonical" href="https://diptarafder.com/">
-    
     <link href="https://fonts.googleapis.com/css?family=Pacifico:400|Poppins:300,400,600,700" rel="stylesheet">
 
     <style>
-        /* FULL CSS STYLE BLOCK */
         :root {
             --primary: #d22948;
             --bg-dark: #1a1a1a;
@@ -20,68 +16,146 @@ Welcome to the Index.html wiki!
             --text-light: #ffffff;
         }
 
-        body { 
-            margin: 0; 
-            font-family: 'Poppins', sans-serif; 
-            background-color: var(--bg-dark); 
-            color: var(--text-light); 
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
             line-height: 1.6;
         }
 
         /* Navigation */
-        nav { 
-            background: #111; 
-            padding: 1rem; 
-            position: sticky; 
-            top: 0; 
-            z-index: 1000; 
+        nav {
+            background: #111;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
             border-bottom: 1px solid #333;
         }
-        .nav-container { 
-            max-width: 1100px; 
-            margin: 0 auto; 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
-        .logo { font-family: 'Pacifico', cursive; color: var(--primary); font-size: 1.5rem; text-decoration: none; }
-        .nav-links a { color: white; text-decoration: none; margin-left: 20px; font-weight: 300; font-size: 0.9rem; }
+
+        .logo {
+            font-family: 'Pacifico', cursive;
+            color: var(--primary);
+            font-size: 1.5rem;
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 300;
+            font-size: 0.9rem;
+        }
 
         /* Header */
-        .hero { 
-            text-align: center; 
-            padding: 100px 20px; 
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
             background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://r.8b.io/759243/images/ca05-1-h_mkx8cb9c.jpg');
             background-size: cover;
             background-position: center;
         }
-        .hero h1 { font-size: 4rem; margin: 0; color: var(--primary); }
-        .hero p { font-size: 1.5rem; opacity: 0.8; }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin: 0;
+            color: var(--primary);
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
 
         /* Profile Section */
-        .container { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
-        .profile-flex { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
-        .profile-img { flex: 1; min-width: 300px; }
-        .profile-img img { width: 100%; border-radius: 20px; border: 3px solid #333; box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
-        .profile-text { flex: 1; min-width: 300px; }
-        
+        .profile-flex {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .profile-img img {
+            max-width: 400px;
+            width: 100%;
+            border-radius: 15px;
+            border: 2px solid #333;
+        }
+
         /* Stats Grid */
-        .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 30px; text-align: center; }
-        .stat-item h4 { color: var(--primary); font-size: 2rem; margin: 0; }
-        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .stat-item h4 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin: 0;
+        }
+
         /* Cards Section */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .card { background: var(--card-bg); padding: 30px; border-radius: 15px; border-left: 5px solid var(--primary); transition: 0.3s; }
-        .card:hover { transform: translateY(-5px); background: #333; }
-        .card a { color: var(--primary); text-decoration: none; font-weight: bold; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #333;
+        }
+
+        .card a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+        }
 
         /* Footer */
-        footer { text-align: center; padding: 40px; color: #666; font-size: 0.8rem; border-top: 1px solid #333; }
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 60px;
+            color: #666;
+            font-size: 0.8rem;
+            border-top: 1px solid #333;
+            background-color: #111;
+        }
 
         /* Mobile Responsive */
         @media (max-width: 768px) {
             .hero h1 { font-size: 2.5rem; }
             .profile-flex { flex-direction: column; text-align: center; }
+            .profile-img img { max-width: 100%; }
+            .stats { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -92,7 +166,7 @@ Welcome to the Index.html wiki!
             <a href="/" class="logo">Dip Tarafder</a>
             <div class="nav-links">
                 <a href="https://diptarafder.com">HOME</a>
-                <a href="https://www.facebook.com/share/14XQtgeVUnb/">FACEBOOK</a>
+                <a href="https://www.facebook.com/share/14XQtgeVUnb/" target="_blank">FACEBOOK</a>
             </div>
         </div>
     </nav>
@@ -105,12 +179,13 @@ Welcome to the Index.html wiki!
     <div class="container">
         <div class="profile-flex">
             <div class="profile-img">
-                <img src="https://r.8b.io/759243/images/ca05-1-h_mkx8cb9c.jpg" alt="Dip Tarafder">
+                <img src="https://r.8b.io/759243/images/ca05-1-h_mkx8cb9c.jpg" alt="Profile Image">
             </div>
             <div class="profile-text">
                 <h2 style="font-size: 3rem; margin: 0;">Hey&lt;it'z-&gt;</h2>
                 <h3 style="color: var(--primary); font-size: 2rem;">Dip tarafder</h3>
                 <p>Hey, MY CHILD_IF YOU NEED ME(dip.R)_THEN CONNECT WITH ME..CAUSE: &lt;i_can_create/&amp;/i_can_erase.. So, don't felt shy. cz u'r bro always-sty-HIGH.</p>
+                
                 <div class="stats">
                     <div class="stat-item"><h4>19+</h4><p>Age</p></div>
                     <div class="stat-item"><h4>Single</h4><p>Status</p></div>
@@ -120,29 +195,31 @@ Welcome to the Index.html wiki!
         </div>
 
         <h2 style="text-align: center; margin: 60px 0 30px;">Information</h2>
+        
         <div class="grid">
             <div class="card">
                 <h3>#SINGLE-PRO</h3>
                 <p>STAY SINGLE Be HAPPY 😇🤘<br><em>&lt;advise + warning&gt;</em></p>
             </div>
             <div class="card">
-                <h3><a href="https://www.facebook.com/share/14XQtgeVUnb/">On Facebook</a></h3>
+                <h3><a href="https://www.facebook.com/share/14XQtgeVUnb/" target="_blank">On Facebook</a></h3>
                 <p>Get me there officially at @DIP.T</p>
             </div>
             <div class="card">
                 <h3>Anti-Programmer</h3>
-                <p>Made with pains & passions</p>
+                <p>Made with pains & passions.</p>
             </div>
         </div>
     </div>
 
     <footer>
-        <p> © 2026 DIPTARAFDER.COM | Built with Passion</p>l
-}
-    <footer>        <div class="footer-tagline">"I can create & I can erase..."</div>
-        
-        <div class="copyright">
-            &copy; 2026 <span style="color: var(--primary);">Dip Tarafder</span> | Official Dashboard
+        <div class="footer-content">
+            <p>© 2026 DIPTARAFDER.COM | Built with Passion</p>
+            <div class="copyright">
+                &copy; 2026 <span style="color: var(--primary);">Dip Tarafder</span> | Official Dashboard
+            </div>
         </div>
-    </div>
-</footer>
+    </footer>
+
+</body>
+</html>
