@@ -257,3 +257,47 @@
 
 </body>
 </html>
+
+    <div class="clock-container">
+        <div id="live-clock">00:00:00</div>
+        <p style="font-size: 0.8rem; margin: 0; opacity: 0.6;">System Time</p>
+    </div>
+
+    <button onclick="topFunction()" id="backToTop" title="Go to top">▲</button>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-tagline">"I can create & I can erase..."</div>
+            <div class="copyright">
+                &copy; 2026 <strong>Dip Tarafder</strong> | Official Dashboard
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        function updateClock() {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('live-clock').textContent = `${hours}:${minutes}:${seconds}`;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        let mybutton = document.getElementById("backToTop");
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        };
+
+        function topFunction() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+    </script>
+
+</body> </html>
