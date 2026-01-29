@@ -151,3 +151,67 @@ Welcome to the Index.html wiki!
       <priority>1.0</priority>
    </url>
 </urlset>
+<div class="sidebar-status">
+    <div id="digital-clock">00:00:00</div>
+    <div class="pulse-container">
+        <span class="pulse-dot"></span> System Online
+    </div>
+</div>
+.sidebar-status {
+    margin-top: auto; /* Pushes it to the bottom of the sidebar */
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-family: monospace;
+}
+#digital-clock {
+    font-size: 1.2rem;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+.pulse-dot {
+    height: 8px;
+    width: 8px;
+    background-color: #00ff00;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 8px #00ff00;
+    animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+<div class="skills-section">
+    <h3>Power Levels</h3>
+    <div class="skill-container">
+        <p>Creativity</p>
+        <div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div>
+    </div>
+    <div class="skill-container">
+        <p>Erasure Level</p>
+        <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+    </div>
+</div>
+<script>
+    // Live Digital Clock
+    function updateClock() {
+        const now = new Date();
+        const time = now.getHours().toString().padStart(2, '0') + ":" + 
+                     now.getMinutes().toString().padStart(2, '0') + ":" + 
+                     now.getSeconds().toString().padStart(2, '0');
+        document.getElementById('digital-clock').innerText = time;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // Smooth Scrolling for Links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
